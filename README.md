@@ -3,7 +3,9 @@
 A free, offline Bible for Android tablets that you can write in with a pen, like a printed Bible.
 
 - Handwrite directly on the text and in a hidden margin; every stroke is saved on your device
-- Highlights, bookmarks, typed notes, full-text search, dark / sepia / light themes
+- Highlights, bookmarks, typed notes, full-text search, pinch zoom
+- Customize each translation: themes, 8 reading fonts, heading fonts, paper colour, ruled or dotted paper,
+  text width, colours, verse-by-verse layout
 - No account, no ads, no tracking. The only network use is checking this page for updates
 - Export all your notes to one backup file (Settings → Backup)
 
@@ -69,4 +71,6 @@ plain-text edition.
 - Alkitab Yang Terbuka (AYT) © 2011–2024 Yayasan Lembaga SABDA (YLSA), [ayt.co](https://ayt.co).
   Non-commercial use is free; derivatives under Creative Commons BY-NC-SA. Shown unchanged
   in this free app.
-- Source Serif 4 typeface: SIL Open Font License 1.1.
+- Typefaces: Source Serif 4, Cormorant Garamond, Playfair Display, Source Sans 3, Nunito, Charis SIL,
+  Gelasio, Libre Baskerville, Great Vibes, Dancing Script, Parisienne, Sacramento, Caveat and DM Serif
+  Display, all under the SIL Open Font License 1.1 (licence texts ship inside the app).
